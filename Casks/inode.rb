@@ -1,6 +1,6 @@
 cask "inode" do
-  version "0.17.0,40"
-  sha256 "cd39d664c0e01ce504e4b8cd3cf44781695e770167814a6d19c5345fcb771038"
+  version "0.17.1,41"
+  sha256 "c9e5f144d539f5517f237e3894a3b5c69b2eb74dec553aa304d693773ea1dae0"
 
   url "https://inode.pro/updates/Inode-#{version.csv.first}.zip"
   name "Inode"
