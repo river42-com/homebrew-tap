@@ -1,6 +1,6 @@
 cask "ccshot" do
-  version "0.9.0,11"
-  sha256 "4a148e34c83230a7c227174f5d44b900399a59ff4b341c977ddfe00420e0a5a3"
+  version "0.10.0,12"
+  sha256 "4b1539b089016e76932d6215f8e0e8a2689c27a4479ef1b1ffda198f95a732c9"
 
   url "https://ccshot.net/updates/ccshot-#{version.csv.first}.zip"
   name "ccshot"
