@@ -1,6 +1,6 @@
 cask "snapgrep" do
-  version "0.43.0,140"
-  sha256 "cef1e662b98167cb1c66f0b23214cf37d23353651bc8fe3f4791eaf76d04951f"
+  version "0.43.1,141"
+  sha256 "ea19fd9f55b72a2b49b593c9e1a1a38b24a65c3c95f95824043e4d19885d9b68"
 
   url "https://snapgrep.com/updates/SnapGrep-#{version.csv.first}.zip"
   name "SnapGrep"
